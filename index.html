@@ -1,0 +1,1005 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <!-- Required meta tags -->
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <!--CSS Link -->
+    <link rel="stylesheet" href="./style.css" />
+    <!-- Bootstrap CSS -->
+    <!--<link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css"
+      integrity="sha384-Vkoo8x4CGsO3+Hhxv8T/Q5PaXtkKtu6ug5TOeNV6gBiFeWPGFN9MuhOf23Q9Ifjh"
+      crossorigin="anonymous"
+    />-->
+    <link
+      rel="stylesheet"
+      href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    />
+    <!--Fontawesome Link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <title>Resume</title>
+  </head>
+  <body>
+    <!--nav-bar start -->
+    <nav
+      class="navbar navbar-expand-lg sticky-top navbar-dark bg-dark shadow-sm"
+    >
+      <div class="container">
+        <a class="navbar-brand fw-bold text-uppercase" href="#">
+          <span class="text-info">Kaung</span> Satt
+        </a>
+        <button
+          class="navbar-toggler border-0"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNavDropdown"
+          aria-controls="navbarNavDropdown"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#skills">Skills</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#certificates">Certificates</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#services">Services</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#projects">Projects</a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="#profiles">Profile</a>
+            </li>
+            <!--<li class="nav-item dropdown">
+              <a
+                class="nav-link dropdown-toggle"
+                href="#"
+                id="navbarDropdownMenuLink"
+                role="button"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Projects
+              </a>
+              <ul
+                class="dropdown-menu dropdown-menu-dark dropdown-menu-end shadow"
+                aria-labelledby="navbarDropdownMenuLink"
+              >
+                <li>
+                  <a class="dropdown-item" href="#">POS System (Laravel)</a>
+                </li>
+                <li><a class="dropdown-item" href="#">Pure PHP Blog</a></li>
+                <li><hr class="dropdown-divider" /></li>
+                <li><a class="dropdown-item" href="#">Other Projects</a></li>
+              </ul>
+            </li>-->
+          </ul>
+        </div>
+      </div>
+    </nav>
+    <!--nav-bar end -->
+    <!--Home section start-->
+    <section id="home">
+      <div class="container-fluid p-0">
+        <div id="homeCarousel" class="carousel slide" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#homeCarousel"
+              data-bs-slide-to="0"
+              class="active"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#homeCarousel"
+              data-bs-slide-to="1"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#homeCarousel"
+              data-bs-slide-to="2"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active vh-100">
+              <div class="overlay"></div>
+              <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+                class="d-block w-100 h-100 object-fit-cover"
+                alt="Coding Background"
+              />
+              <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100"
+              >
+                <p
+                  class="text-info text-uppercase fw-bold tracking-widest mb-2 small"
+                >
+                  Available for Hire
+                </p>
+                <h1 class="display-2 fw-extrabold text-white mb-3">
+                  Welcome to <span class="text-gradient">My Portfolio</span>
+                </h1>
+                <p class="fs-4 fw-light text-white-50 max-w-700">
+                  I am a
+                  <span class="text-white fw-normal">Junior Web Developer</span>
+                  specializing in PHP & Laravel.
+                </p>
+                <p class="small text-white-50 mt-2 italic">
+                  Building scalable solutions from the ground up.
+                </p>
+              </div>
+            </div>
+
+            <div class="carousel-item vh-100">
+              <div class="overlay"></div>
+              <img
+                src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+                class="d-block w-100 h-100 object-fit-cover"
+                alt="Backend Background"
+              />
+              <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100"
+              >
+                <p
+                  class="text-info text-uppercase fw-bold tracking-widest mb-2 small"
+                >
+                  Server-Side Excellence
+                </p>
+
+                <h2 class="display-3 fw-bold text-white mb-3">
+                  Robust <span class="text-gradient">Backend Systems</span>
+                </h2>
+
+                <p class="fs-4 fw-light text-white-50 max-w-700">
+                  Building secure architectures using
+                  <span class="text-white fw-normal">PHP</span> and
+                  <span class="text-white fw-normal">Laravel</span> for
+                  high-performance applications.
+                </p>
+
+                <p class="small text-white-50 mt-2">
+                  Expertise in Eloquent ORM, Migrations, and RESTful API Design.
+                </p>
+
+                <div class="mt-4 d-flex gap-4">
+                  <div class="text-center">
+                    <i class="fa-brands fa-php fa-3x text-info hover-glow"></i>
+                    <p class="small text-white-50 mt-2">PHP</p>
+                  </div>
+                  <div class="text-center">
+                    <i
+                      class="fa-brands fa-laravel fa-3x text-info hover-glow"
+                    ></i>
+                    <p class="small text-white-50 mt-2">Laravel</p>
+                  </div>
+                  <div class="text-center">
+                    <i
+                      class="fa-solid fa-database fa-3x text-info hover-glow"
+                    ></i>
+                    <p class="small text-white-50 mt-2">MySQL</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item vh-100">
+              <div class="overlay"></div>
+              <img
+                src="https://images.unsplash.com/photo-1547658719-da2b51169166?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80"
+                class="d-block w-100 h-100 object-fit-cover"
+                alt="Front-End Background"
+              />
+              <div
+                class="carousel-caption d-flex flex-column justify-content-center align-items-center h-100"
+              >
+                <p
+                  class="text-info text-uppercase fw-bold tracking-widest mb-2 small"
+                >
+                  Interactive UI
+                </p>
+                <h2 class="display-3 fw-bold text-white mb-3">
+                  Modern <span class="text-gradient">Front-End Skills</span>
+                </h2>
+                <p class="fs-4 fw-light text-white-50 max-w-700">
+                  Currently mastering React to build high-performance web
+                  applications.
+                </p>
+                <p class="small text-white-50 mt-2">
+                  Focused on Responsive Design and State Management.
+                </p>
+                <div class="mt-4">
+                  <i
+                    class="fa-brands fa-react fa-3x text-info mx-3 hover-glow"
+                  ></i>
+                  <i
+                    class="fa-brands fa-bootstrap fa-3x text-info mx-3 hover-glow"
+                  ></i>
+                  <i
+                    class="fa-brands fa-js fa-3x text-info mx-3 hover-glow"
+                  ></i>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#homeCarousel"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon"></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#homeCarousel"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!--Home sectioin end-->
+    <!--About Section Start -->
+    <section class="main py-5" id="about">
+      <div class="container py-5 section-end-border">
+        <div class="row align-items-center py-5">
+          <div class="col-lg-6 order-2 order-lg-1 text-center text-lg-start">
+            <h3 class="display-5 fw-bold">
+              <small class="fs-5 text-muted fw-normal">Hello I'm</small> <br />
+              Kaung Satt
+            </h3>
+            <h5 class="text-info mb-4">WEB Developer</h5>
+
+            <div class="contact-info mb-4">
+              <div
+                class="d-flex align-items-center justify-content-center justify-content-lg-start mb-2"
+              >
+                <span class="me-3">📍</span>
+                <span>No.14, Pyinkatoe Street, North Dagon, Yangon</span>
+              </div>
+              <div
+                class="d-flex align-items-center justify-content-center justify-content-lg-start mb-2"
+              >
+                <span class="me-3">📞</span>
+                <a
+                  href="tel:+959426367177"
+                  class="text-decoration-none text-dark"
+                  >+95 942 636 7177</a
+                >
+              </div>
+              <div
+                class="d-flex align-items-center justify-content-center justify-content-lg-start mb-4"
+              >
+                <span class="me-3">✉️</span>
+                <a
+                  href="mailto:kaungsatt110@gmail.com"
+                  class="text-decoration-none text-dark"
+                  >kaungsatt110@gmail.com</a
+                >
+              </div>
+            </div>
+
+            <div class="mt-5">
+              <a
+                href="./image/KaungSattResume (update) - Copy.pdf"
+                target="_blank"
+                class="btn btn-info btn-lg me-3 px-4 rounded-pill text-white"
+              >
+                View My Resume
+              </a>
+              <a
+                href="mailto:kaungsatt110@gmail.com"
+                class="btn btn-outline-dark btn-lg px-4 rounded-pill"
+                >Hire Me</a
+              >
+            </div>
+          </div>
+
+          <div class="col-lg-6 order-1 order-lg-2 mb-5 mb-lg-0 text-center">
+            <div class="profile-img-container">
+              <img
+                src="./image/myimgTwo.jpg"
+                alt="Kaung Satt"
+                class="img-fluid rounded-circle shadow-lg profile-blob"
+                style="
+                  width: 80%;
+                  max-width: 400px;
+                  border: 10px solid rgba(13, 202, 240, 0.1);
+                "
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--About Section End-->
+
+    <!--Skills Section start -->
+    <section id="skills">
+      <div class="container py-5 section-end-border">
+        <h2 class="text-center fw-bold">Tech Skills</h2>
+        <!--<p class="text-center text-danger fw-bold">Ya'll Invited</p>-->
+        <h3 class="fs-5 text-info fw-normal italic text-center">
+          Building modern, full-stack web applications with a focus on
+          performance and clean code.
+        </h3>
+
+        <div class="row mt-5">
+          <div class="col-md-4">
+            <ul class="custom-list">
+              <li>HTML5 / CSS3</li>
+              <li>JavaScript (ES6+)</li>
+              <li>React.js</li>
+              <li>Vue.js</li>
+              <li>Bootstrap 5</li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <ul class="custom-list">
+              <li>PHP (Core)</li>
+              <li>Laravel Framework</li>
+              <li>MySQL Database</li>
+              <li>WordPress CMS</li>
+              <li>Git / GitHub</li>
+            </ul>
+          </div>
+
+          <div class="col-md-4">
+            <ul class="custom-list">
+              <li class="text-info fw-bold">AI</li>
+              <li class="text-muted">React Native (Mobile)</li>
+              <li class="text-muted">API</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Skills Section end -->
+
+    <!--Certificates Section start -->
+    <section id="certificates" class="py-5 bg-light">
+      <div class="container">
+        <h2 class="text-center fw-bold mb-5">My Professional Certificates</h2>
+        <div id="pdfCarousel" class="carousel slide" data-bs-ride="false">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                  <div class="pdf-card">
+                    <div class="pdf-container">
+                      <embed
+                        src="./image/React.pdf"
+                        type="application/pdf"
+                        width="100%"
+                        height="250px"
+                      />
+                    </div>
+                    <div class="p-4">
+                      <h6 class="fw-bold mb-1">React</h6>
+                      <a
+                        href="./image/React.pdf"
+                        target="_blank"
+                        class="btn btn-sm btn-outline-primary w-100 mt-2"
+                        >View Full PDF</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                  <div class="pdf-card">
+                    <div class="pdf-container">
+                      <embed
+                        src="./image/Laravel.pdf"
+                        type="application/pdf"
+                        width="100%"
+                        height="250px"
+                      />
+                    </div>
+                    <div class="p-4">
+                      <h6 class="fw-bold mb-1">Laravel</h6>
+                      <a
+                        href="./image/Laravel.pdf"
+                        target="_blank"
+                        class="btn btn-sm btn-outline-primary w-100 mt-2"
+                        >View Full PDF</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                  <div class="pdf-card">
+                    <div class="pdf-container">
+                      <embed
+                        src="./image/WordPress.pdf"
+                        type="application/pdf"
+                        width="100%"
+                        height="250px"
+                      />
+                    </div>
+                    <div class="p-3">
+                      <h6 class="fw-bold mb-1">Word Press</h6>
+                      <a
+                        href="./image/WordPress.pdf"
+                        target="_blank"
+                        class="btn btn-sm btn-outline-primary w-100 mt-2"
+                        >View Full PDF</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                  <div class="pdf-card">
+                    <div class="pdf-container">
+                      <embed
+                        src="./image/Laravel Vue.js Course.pdf"
+                        type="application/pdf"
+                        width="100%"
+                        height="250px"
+                      />
+                    </div>
+                    <div class="p-4">
+                      <h6 class="fw-bold mb-1">Laravel + Vuejs</h6>
+                      <a
+                        href="./image/Laravel Vue.js Course.pdf"
+                        target="_blank"
+                        class="btn btn-sm btn-outline-primary w-100 mt-2"
+                        >View Full PDF</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                  <div class="pdf-card">
+                    <div class="pdf-container">
+                      <embed
+                        src="./image/KAUNG SATT FDC Certificate (1).pdf"
+                        type="application/pdf"
+                        width="100%"
+                        height="250px"
+                      />
+                    </div>
+                    <div class="p-4">
+                      <h6 class="fw-bold mb-1">FDC Certificate</h6>
+                      <a
+                        href="./image/KAUNG SATT FDC Certificate (1).pdf"
+                        target="_blank"
+                        class="btn btn-sm btn-outline-primary w-100 mt-2"
+                        >View Full PDF</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                  <div class="pdf-card">
+                    <div class="pdf-container">
+                      <embed
+                        src="./image/WebDesignCourse.pdf"
+                        type="application/pdf"
+                        width="100%"
+                        height="250px"
+                      />
+                    </div>
+                    <div class="p-3">
+                      <h6 class="fw-bold mb-1">Web Design</h6>
+                      <a
+                        href="./image/WebDesignCourse.pdf"
+                        target="_blank"
+                        class="btn btn-sm btn-outline-primary w-100 mt-2"
+                        >View Full PDF</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#pdfCarousel"
+            data-bs-slide="prev"
+          >
+            <span
+              class="carousel-control-prev-icon bg-dark rounded-circle"
+              aria-hidden="true"
+            ></span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#pdfCarousel"
+            data-bs-slide="next"
+          >
+            <span
+              class="carousel-control-next-icon bg-dark rounded-circle"
+              aria-hidden="true"
+            ></span>
+          </button>
+        </div>
+      </div>
+    </section>
+    <!--Certificates Section end-->
+
+    <!--Work And Experience Section start -->
+    <section id="services">
+      <div class="container py-5 section-end-border">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold display-5">What can I do?</h2>
+          <p class="text-muted">
+            A breakdown of my technical expertise and development capabilities.
+          </p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+          <div class="col">
+            <div
+              class="skill-card h-100 shadow-sm border-0 rounded-3 overflow-hidden"
+            >
+              <div
+                class="card-header-custom bg-info text-white p-3 d-flex justify-content-between align-items-center"
+              >
+                <span
+                  class="badge rounded-pill bg-white text-info fs-6 shadow-sm"
+                  >01</span
+                >
+                <h6 class="mb-0 fw-bold">FRONTEND</h6>
+              </div>
+              <div class="card-body text-center">
+                <div class="icon-section text-info mb-3">
+                  <i class="fa-brands fa-react fa-3x mt-2"></i>
+                </div>
+                <ul class="list-unstyled text-start small">
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-info me-2"></i>React.js &
+                    Vue.js UI
+                  </li>
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-info me-2"></i>Bootstrap
+                    Responsive Design
+                  </li>
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-info me-2"></i>Modern ES6+
+                    JavaScript
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="skill-card h-100 shadow-sm border-0 rounded-3 overflow-hidden"
+            >
+              <div
+                class="card-header-custom bg-primary text-white p-3 d-flex justify-content-between align-items-center"
+              >
+                <span
+                  class="badge rounded-pill bg-white text-primary fs-6 shadow-sm"
+                  >02</span
+                >
+                <h6 class="mb-0 fw-bold">BACKEND</h6>
+              </div>
+              <div class="card-body text-center">
+                <div class="icon-section text-primary mb-3">
+                  <i class="fa-brands fa-laravel fa-3x mt-2"></i>
+                </div>
+                <ul class="list-unstyled text-start small">
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-primary me-2"></i>Laravel
+                    Framework
+                  </li>
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-primary me-2"></i>MySQL
+                    Database Design
+                  </li>
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-primary me-2"></i>RESTful
+                    API Integration
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="skill-card h-100 shadow-sm border-0 rounded-3 overflow-hidden"
+            >
+              <div
+                class="card-header-custom bg-dark text-white p-3 d-flex justify-content-between align-items-center"
+              >
+                <span
+                  class="badge rounded-pill bg-white text-dark fs-6 shadow-sm"
+                  >03</span
+                >
+                <h6 class="mb-0 fw-bold">CMS & TOOLS</h6>
+              </div>
+              <div class="card-body text-center">
+                <div class="icon-section text-dark mb-3">
+                  <i class="fa-brands fa-wordpress fa-3x mt-2"></i>
+                </div>
+                <ul class="list-unstyled text-start small">
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-dark me-2"></i>WordPress
+                    Customization
+                  </li>
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-dark me-2"></i>Git / GitHub
+                    Workflow
+                  </li>
+                  <li class="mb-2">
+                    <i class="fa-solid fa-check text-dark me-2"></i>Clean Coding
+                    Practices
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="col">
+            <div
+              class="skill-card h-100 shadow-sm border-0 rounded-3 overflow-hidden"
+            >
+              <div
+                class="card-header-custom bg-warning text-dark p-3 d-flex justify-content-between align-items-center"
+              >
+                <span
+                  class="badge rounded-pill bg-dark text-white fs-6 shadow-sm"
+                  >04</span
+                >
+                <h6 class="mb-0 fw-bold">NEXT STEPS</h6>
+              </div>
+              <div class="card-body text-center">
+                <div class="icon-section text-warning mb-3">
+                  <i class="fa-solid fa-rocket fa-3x mt-2"></i>
+                </div>
+                <ul class="list-unstyled text-start small">
+                  <li class="mb-2">
+                    <i class="fa-solid fa-arrow-right text-warning me-2"></i>AI
+                    Integration
+                  </li>
+                  <li class="mb-2">
+                    <i class="fa-solid fa-arrow-right text-warning me-2"></i
+                    >React Native Mobile
+                  </li>
+                  <li class="mb-2">
+                    <i class="fa-solid fa-arrow-right text-warning me-2"></i
+                    >Advanced Laravel
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Work And Experience Section end-->
+    <!--Project Section start -->
+    <section id="projects" class="py-5 bg-white">
+      <div class="container">
+        <div class="text-center mb-5">
+          <h2 class="fw-bold">My Project Files</h2>
+          <p class="text-muted">
+            Direct access to my source code folders on Google Drive
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm project-folder-card">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center mb-3">
+                  <div class="folder-icon me-3">
+                    <i class="fa-solid fa-folder-open fa-2x text-warning"></i>
+                  </div>
+                  <h5 class="card-title mb-0 fw-bold">Laravel + Vue</h5>
+                </div>
+                <p class="card-text text-muted small">
+                  A complete Point of Sale system built with
+                  <strong>PHP and Laravel</strong>. Includes inventory and sales
+                  reporting.
+                </p>
+                <div class="mb-3">
+                  <span class="badge bg-light text-primary border"
+                    >Laravel</span
+                  >
+                  <span class="badge bg-light text-primary border">MySQL</span>
+                </div>
+                <a
+                  href="https://drive.google.com/drive/folders/1_6MTEKT2c3MYyuZwaKvqllMZOT9sFOTp"
+                  target="_blank"
+                  class="btn btn-outline-dark w-100 mt-2"
+                >
+                  <i class="fa-brands fa-google-drive me-2"></i>Open Drive
+                  Folder
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm project-folder-card">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center mb-3">
+                  <div class="folder-icon me-3">
+                    <i class="fa-solid fa-folder-open fa-2x text-warning"></i>
+                  </div>
+                  <h5 class="card-title mb-0 fw-bold">PHP Blog System</h5>
+                </div>
+                <p class="card-text text-muted small">
+                  A blog system developed using <strong>Pure PHP</strong> to
+                  demonstrate fundamental backend and database logic.
+                </p>
+                <div class="mb-3">
+                  <span class="badge bg-light text-success border"
+                    >Pure PHP</span
+                  >
+                  <span class="badge bg-light text-success border">SQL</span>
+                </div>
+                <a
+                  href="https://drive.google.com/drive/folders/166-agcyN4a4D5fUZFiaNZSUronRCLMH0"
+                  target="_blank"
+                  class="btn btn-outline-dark w-100 mt-2"
+                >
+                  <i class="fa-brands fa-google-drive me-2"></i>Open Drive
+                  Folder
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <div class="card h-100 border-0 shadow-sm project-folder-card">
+              <div class="card-body p-4">
+                <div class="d-flex align-items-center mb-3">
+                  <div class="folder-icon me-3">
+                    <i class="fa-solid fa-folder-open fa-2x text-warning"></i>
+                  </div>
+                  <h5 class="card-title mb-0 fw-bold">Responsive UI</h5>
+                </div>
+                <p class="card-text text-muted small">
+                  A collection of responsive website templates utilizing
+                  <strong>Bootstrap</strong> and custom CSS.
+                </p>
+                <div class="mb-3">
+                  <span class="badge bg-light text-info border">Bootstrap</span>
+                  <span class="badge bg-light text-info border">CSS3</span>
+                </div>
+                <a
+                  href="https://drive.google.com/drive/folders/1T2zp8PE5mpvy1HshzgFsm9V_QxXNOn15"
+                  target="_blank"
+                  class="btn btn-outline-dark w-100 mt-2"
+                >
+                  <i class="fa-brands fa-google-drive me-2"></i>Open Drive
+                  Folder
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Project Section end-->
+
+    <!--Profile section start -->
+    <section
+      id="profiles"
+      class="bg-light py-5 min-vh-100 d-flex align-items-center"
+    >
+      <div class="container section-end-border">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card border-0 shadow-sm rounded-3">
+              <div class="card-body p-0">
+                <div class="row g-0">
+                  <div
+                    class="col-md-5 bg-primary text-white text-center p-5 rounded-start-3 d-flex flex-column justify-content-center align-items-center"
+                  >
+                    <!--Profile Image -->
+                    <div
+                      class="bg-white text-primary rounded-circle d-flex align-items-center justify-content-center overflow-hidden shadow-sm mb-3"
+                      style="width: 120px; height: 120px"
+                    >
+                      <img
+                        src="./image/Gemini_Generated_Image_3pa3ws3pa3ws3pa3.png"
+                        alt="Kaung Satt Profile"
+                        style="width: 100%; height: 100%; object-fit: cover"
+                      />
+                    </div>
+                    <h4 class="fw-bold mb-1">Kaung Satt</h4>
+                    <p class="text-white-50 small mb-0">Junior Web Developer</p>
+                  </div>
+
+                  <div class="col-md-7 p-5">
+                    <div
+                      class="d-flex justify-content-between align-items-center mb-4 border-bottom pb-3"
+                    >
+                      <h5 class="fw-bold text-dark mb-0">My Info</h5>
+                      <!--disable edit btn-->
+                      <!--<button
+                        class="btn btn-sm btn-outline-primary rounded-pill px-3"
+                      >
+                        <i class="fas fa-user-edit me-2"></i>Edit
+                      </button>-->
+                    </div>
+
+                    <div class="row g-3">
+                      <div class="col-12 d-flex align-items-center">
+                        <div
+                          class="icon-box text-primary me-3 text-center"
+                          style="width: 30px"
+                        >
+                          <i class="fas fa-envelope fa-lg"></i>
+                        </div>
+                        <div>
+                          <span class="text-muted small d-block">Email</span>
+                          <span class="fw-medium text-dark"
+                            >kaungsatt110@gmail.com</span
+                          >
+                        </div>
+                      </div>
+
+                      <div class="col-12 d-flex align-items-center">
+                        <div
+                          class="icon-box text-primary me-3 text-center"
+                          style="width: 30px"
+                        >
+                          <i class="fas fa-phone-alt fa-lg"></i>
+                        </div>
+                        <div>
+                          <span class="text-muted small d-block"
+                            >Phone Number</span
+                          >
+                          <span class="fw-medium text-dark"
+                            >+95 942 636 7177</span
+                          >
+                        </div>
+                      </div>
+
+                      <div class="col-12 d-flex align-items-center">
+                        <div
+                          class="icon-box text-primary me-3 text-center"
+                          style="width: 30px"
+                        >
+                          <i class="fas fa-birthday-cake fa-lg"></i>
+                        </div>
+                        <div>
+                          <span class="text-muted small d-block"
+                            >Date of Birth</span
+                          >
+                          <span class="fw-medium text-dark"
+                            >Aungust 9, 1993</span
+                          >
+                        </div>
+                      </div>
+
+                      <div class="col-12 d-flex align-items-center">
+                        <div
+                          class="icon-box text-primary me-3 text-center"
+                          style="width: 30px"
+                        >
+                          <i class="fas fa-venus-mars fa-lg"></i>
+                        </div>
+                        <div>
+                          <span class="text-muted small d-block">Gender</span>
+                          <span class="fw-medium text-dark">Male</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!--Profile section end-->
+
+    <!--footer section start -->
+    <footer class="bg-dark text-white py-5 mt-5">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-4 text-center text-md-start mb-4 mb-md-0">
+            <h5 class="fw-bold"><span class="text-info">Kaung</span> Satt</h5>
+            <p class="text-white-50 small mb-0">
+              Building robust web solutions with PHP & Laravel.
+            </p>
+          </div>
+
+          <div class="col-md-4 text-center mb-4 mb-md-0">
+            <div class="d-flex justify-content-center gap-3">
+              <i class="fa-brands fa-html5 text-white-50" title="HTML5"></i>
+              <i class="fa-brands fa-css3-alt text-white-50" title="CSS3"></i>
+              <i
+                class="fa-brands fa-bootstrap text-white-50"
+                title="Bootstrap 5"
+              ></i>
+              <i class="fa-brands fa-react text-white-50" title="React"></i>
+              <i class="fa-brands fa-vuejs text-white-50" title="Vue.js"></i>
+              <i class="fa-brands fa-php text-white-50" title="PHP"></i>
+              <i
+                class="fa-solid fa-server text-white-50"
+                title="Laravel (Server)"
+              ></i>
+              <i class="fa-brands fa-js text-white-50" title="JavaScript"></i>
+            </div>
+            <p class="text-white-50 small mt-2">© 2026 All Rights Reserved.</p>
+          </div>
+
+          <div class="col-md-4 text-center text-md-end">
+            <div class="social-links">
+              <!--<a
+                href="#"
+                class="text-white-50 me-3 text-decoration-none hover-info"
+                ><i class="fa-brands fa-github fa-lg"></i
+              ></a>
+              <a
+                href="#"
+                class="text-white-50 me-3 text-decoration-none hover-info"
+                ><i class="fa-brands fa-linkedin fa-lg"></i
+              ></a>-->
+              <a
+                href="mailto:kaungsatt110@gmail.com"
+                class="text-white-50 text-decoration-none hover-info"
+                ><i class="fa-solid fa-envelope fa-lg"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+
+        <hr class="my-4 border-secondary opacity-25" />
+
+        <div class="text-center">
+          <p class="small text-white-50 mb-0">
+            Designed & Developed by
+            <span class="text-info fw-semibold">Kaung Satt</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!--footer section end-->
+    <!-- Optional JavaScript -->
+    <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

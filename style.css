@@ -1,0 +1,303 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  /* This ensures your sections don't hide behind the sticky navbar when you click links */
+  scroll-padding-top: 70px; 
+}
+
+.navbar {
+  /* A slightly transparent black looks very modern */
+  background-color: rgba(33, 37, 41, 0.95) !important;
+  backdrop-filter: blur(10px); /* This adds a cool 'glass' effect */
+}
+
+/*home section carousel start */
+/* 1. Font Weights & Spacing */
+.fw-extrabold { font-weight: 800; }
+.tracking-widest { letter-spacing: 0.3rem; }
+.italic { font-style: italic; }
+.max-w-700 { max-width: 700px; }
+
+/* 2. The Text Gradient (Matches your theme) */
+.text-gradient {
+  background: linear-gradient(to right, #0dcaf0, #fff);
+  font-weight: 800;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 3. Icon Glow Effect */
+.hover-glow {
+  transition: all 0.3s ease;
+  filter: drop-shadow(0 0 5px rgba(13, 202, 240, 0.2));
+}
+.hover-glow:hover {
+  transform: scale(1.1);
+  filter: drop-shadow(0 0 15px rgba(13, 202, 240, 0.8));
+}
+/*home section carousel end*/
+/*.navbar {
+    color: white;
+}
+
+.navbar a {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  font-weight: 700;
+}
+.nav-link {
+    color: black;
+    font-size: 1rem;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+.nav-link:hover {
+    text-decoration-line: underline;
+}
+
+.navbar-brand {
+    color: black;
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-decoration: none;
+    cursor: pointer;
+    
+}*/
+.carousel-caption {
+  padding: 20px;
+  background: rgba(0,0,0,0.5);
+  border-radius: 10px;
+}
+
+/*About section Page*/
+/* Floating Animation for the Profile Image */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+  100% { transform: translateY(0px); }
+}
+
+.profile-blob {
+  animation: float 4s ease-in-out infinite;
+  object-fit: cover;
+  aspect-ratio: 1 / 1; /* Keeps it a perfect circle */
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .main {
+    text-align: center; /* Center text on mobile */
+  }
+  .contact-info div {
+    justify-content: center; /* Center icons/text on mobile */
+  }
+}
+
+/* Margin fix for Bootstrap 5 (me-3 instead of mr-3) */
+.me-3 {
+  margin-right: 1rem !important;
+}
+
+/*Skill-section Page */
+.custom-list {
+  list-style: none; /* Remove default bullets */
+  padding-left: 0;
+}
+
+.custom-list li {
+  display: flex;
+  position: relative;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-left: 40px; /* Space for the bulb */
+  font-size: 2rem;
+  font-weight:500;
+  min-height: 40px;
+}
+
+.custom-list li::before { 
+  
+  position: absolute;
+  left: 0;
+  color: #4eb1e3; /* Bootstrap 'warning' yellow */ 
+  
+  /* Critical: You must set the font-family and weight for it to show up */
+  font-family: "Font Awesome 6 Free";
+  font-size: 2rem;
+  font-weight: 900;
+  /* This is the Unicode for fa-lightbulb */
+  content: "\f0eb";
+}
+
+.section-end-border {
+  margin: 5px 0;
+  padding: 5px;
+  box-shadow: 0 10px 15px -10px rgba(0,0,0,0.1);
+  border-bottom: 2px solid #dee2e6;
+}
+
+/*Certificates-section Page */
+.pdf-card {
+  overflow: hidden;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  background: #fff;
+  transition: transform 0.3s ease;
+  border-radius: 8px;
+}
+
+.pdf-card:hover {
+  transform: translateY(-5px);
+}
+
+.pdf-container {
+  position: relative;
+  overflow: hidden;
+  background: #f1f1f1;
+}
+
+/* Prevent interaction with the embed inside the carousel slide 
+   so the user can still swipe/click the card */
+.pdf-container::after {
+  position: absolute;
+  top: 0; left: 0;
+  z-index: 2; width: 100%; height: 100%;
+  content: "";
+  cursor: pointer;
+}
+/* Adjusting carousel controls to be visible on light background */
+.carousel-control-prev, .carousel-control-next {
+  width: 5%;
+}
+
+/*Work and Experience Section start */
+/* Card Styling */
+.skill-card {
+  padding: 30px;
+  background: white;
+  transition: transform 0.3s ease;
+  border-radius: 0 15px;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+}
+
+.card-header-custom {
+  padding: 1.5rem;
+  border-radius: 20px 20px 0 0;
+}
+
+/* Specific Header Colors based on the image */
+.bg-blue-light { background-color: #eef4ff; color: #0d6efd; }
+.bg-green-light { background-color: #f0fff4; color: #198754; }
+.bg-purple-light { background-color: #f3f0ff; color: #6f42c1; }
+
+/* Custom List with Colored Bullets */
+.skill-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.skill-list li {
+  position: relative;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  color: #444;
+  font-size: 0.95rem;
+}
+
+.skill-list li::before {
+  position: absolute;
+  left: 0;
+  line-height: 1;
+  font-size: 1.5rem;
+  font-weight: bold;
+  content: "•";
+}
+
+/* Bullet Colors */
+.skill-list::before { color: #0d6efd; } /* Default blue */
+.list-success li::before { color: #198754; }
+.list-info li::before {color : rgb(63, 145, 212);}
+.list-warn li::before {color :yellowgreen;}
+/*Work and Experience Section end*/
+
+
+/*Projects section start */
+.project-folder-card {
+  border: 1px solid #f0f0f0 !important;
+  transition: all 0.3s ease;
+  border-radius: 15px;
+}
+
+.project-folder-card:hover {
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1) !important;
+  transform: translateY(-10px);
+  border-color: #0dcaf0 !important; 
+}
+
+.folder-icon {
+  padding: 10px;
+  background: #fff9e6; /* Light yellow background for the folder icon */
+  border-radius: 10px;
+}
+
+.badge {
+  padding: 5px 12px;
+  font-weight: 500;
+}
+/*Projects section end*/
+
+/*footer section start */
+footer {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hover-info:hover {
+  color: #0dcaf0 !important; /* Changes to your 'info' blue on hover */
+  transition: 0.3s ease;
+}
+
+/* Optional: Make the tech icons slightly larger on hover */
+.gap-3 i {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.gap-3 i:hover {
+  color: #ffffff !important;
+  transform: scale(1.2);
+}
+/*footer section end*/
+/* Responsive: hide arrows on small mobile screens */
+@media (max-width: 768px) {
+  .custom-ctrl { display: none; }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .main .row {
+    text-align: center;
+  }
+  .contact-info {
+    justify-content: center;
+  }
+  .d-flex.flex-wrap {
+    justify-content: center;
+  }
+}
+@media (max-width: 576px) {
+  .btn {
+    width: 100%;
+    margin-right: 0 !important;
+    margin-bottom: 10px;
+  }
+}
+.navbar ul li a {
+    text-decoration: none;  
+}
